@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: et.aau.selenium.tests.AutomationExerciseE2ETest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 110.3 s -- in et.aau.selenium.tests.AutomationExerciseE2ETest
